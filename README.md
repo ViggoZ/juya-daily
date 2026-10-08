@@ -1,5 +1,7 @@
 # Juya AI Daily Reader
 
+> **已迁移**：阅读器已并入 [decohack.com/ai-daily](https://decohack.com/ai-daily/)，原地址 `viggoz.github.io/juya-daily` 会自动跳转（`?date=` 会跳到对应那一期）。本仓库只保留源码。
+
 [橘鸦 AI 日报](https://github.com/jujuyaya/juya-ai-daily) 的多主题阅读前端，提供更舒适的日报阅读体验。
 
 **在线地址：** https://viggoz.github.io/juya-daily/

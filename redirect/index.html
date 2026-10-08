@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>橘鸦 AI 早报已迁移到 DecoHack</title>
+<link rel="canonical" href="https://decohack.com/ai-daily/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://decohack.com/ai-daily/">
+<script>
+  // 旧地址 /juya-daily/?date=YYYY-MM-DD → decohack.com/ai-daily/YYYY-MM-DD/
+  var d = new URLSearchParams(location.search).get("date");
+  location.replace("https://decohack.com/ai-daily/" + (/^\d{4}-\d{2}-\d{2}$/.test(d || "") ? d + "/" : ""));
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:2rem">
+  橘鸦 AI 早报阅读器已迁移到 <a href="https://decohack.com/ai-daily/">decohack.com/ai-daily</a>，正在跳转…
+</body>
+</html>
